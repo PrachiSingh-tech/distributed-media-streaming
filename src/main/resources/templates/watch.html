@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="${video.title}">Watch Video</title>
+</head>
+<body>
+<h1 th:text="${video.title}">Video</h1>
+
+<video width="640" height="360" controls th:src="@{'/stream/' + ${video.id}}">
+    Your browser does not support the video tag.
+</video>
+
+<br><br>
+<a href="/">Back to list</a>
+</body>
+</html>
